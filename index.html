@@ -3,114 +3,312 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Physiotherapie Hausbesuche Wien. Orthopädie, Neurologie, Lymphdrainage. 18.,19.,20.,21. und 22. Bezirk.">
+<meta name="description" content="Physiotherapie Hausbesuche in Wien: Gleichgewicht und Sturzprävention, Reha nach Knie- und Hüft-OP, Neurologie (Parkinson, ICP), Heilmassage und Lymphdrainage. Wahltherapeut, Schwerpunkt 20. und 21. Bezirk.">
 <title>Bc. Marek Záhorec | Physiotherapie Hausbesuche Wien</title>
+<meta name="theme-color" content="#0d5c63">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-<div id="cookie-banner">
-Diese Website verwendet technisch notwendige Cookies.
-<button onclick="acceptCookies()">Akzeptieren</button>
-</div>
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-balance" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M12 6v8M5 9l7 2 7-2M12 14l-3 7M12 14l3 7"/></symbol>
+    <symbol id="i-knee" viewBox="0 0 24 24"><path d="M9 2v8a3 3 0 0 0 3 3h0a3 3 0 0 1 3 3v6M15 2v6M9 22v-6"/><circle cx="12" cy="13" r="1.5"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9.5 3A3 3 0 0 0 6.6 6.8 3 3 0 0 0 4 10a3 3 0 0 0 1 2.2A3 3 0 0 0 6 17a3 3 0 0 0 3.5 3 2.5 2.5 0 0 0 2.5-2.5V5.5A2.5 2.5 0 0 0 9.5 3zM14.5 3a3 3 0 0 1 2.9 3.8A3 3 0 0 1 20 10a3 3 0 0 1-1 2.2A3 3 0 0 1 18 17a3 3 0 0 1-3.5 3 2.5 2.5 0 0 1-2.5-2.5"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-2a2 2 0 0 0-4 0"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.7 6.3 8.4a8 8 0 1 0 11.4 0z"/></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="m9 21 3-7 3 3v4M7 12l2-4 4 1 3 3 2 0M12 14l-1-5"/></symbol>
+    <symbol id="i-spine" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="4" rx="1"/><rect x="9" y="8" width="6" height="4" rx="1"/><rect x="9" y="14" width="6" height="4" rx="1"/><path d="M12 18v4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </defs>
+</svg>
 
-<nav>
-<div class="container nav">
-<div class="logo">Bc. Marek Záhorec</div>
-<div>
-<a href="#leistungen">Leistungen</a>
-<a href="#preise">Preise</a>
-<a href="#kontakt">Kontakt</a>
-</div>
-</div>
-</nav>
-
-<header class="hero">
-<div class="container hero-grid">
-<div>
-<h1>Physiotherapie bei Ihnen zu Hause in Wien</h1>
-<p>Über 15 Jahre Berufserfahrung. Hausbesuche mit Schwerpunkt im 18., 19., 20., 21. und 22. Bezirk.</p>
-<a class="btn" href="tel:+436607417778"><i class="fa-solid fa-phone"></i> Anrufen</a>
-<a class="btn whatsapp" href="https://wa.me/436607417778"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-</div>
-<div>
-<img src="marek.JPG" alt="Marek Záhorec">
-</div>
-</div>
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a href="#top" class="logo"><span class="logo-mark">MZ</span><span>Marek Záhorec<small>Physiotherapie Hausbesuche</small></span></a>
+    <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu">
+      <a href="#schwerpunkte">Schwerpunkte</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#preise">Preise</a>
+      <a href="#kostenerstattung">Kostenerstattung</a>
+      <a href="#ueber-mich">Über mich</a>
+      <a href="#kontakt" class="btn btn-small">Termin anfragen</a>
+    </nav>
+  </div>
 </header>
 
-<section class="container">
-<h2>Über mich</h2>
-<p>Ich bin Bc. Marek Záhorec, selbstständiger Physiotherapeut mit mehr als 15 Jahren Berufserfahrung. Ausbildung in Piešťany und Spezialisierung auf Orthopädie, Neurologie, Rehabilitation und manuelle Lymphdrainage.</p>
+<main>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow"><svg class="ico"><use href="#i-home"/></svg> Hausbesuche in Wien und Umgebung</p>
+      <h1>Physiotherapie bei Ihnen zu Hause</h1>
+      <p class="lead">Mehr Sicherheit beim Gehen, schneller fit nach der Operation, mehr Lebensqualität mit neurologischen Erkrankungen. Ich komme mit meiner Erfahrung zu Ihnen, Sie müssen nirgendwo hinfahren.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+436607417778"><svg class="ico"><use href="#i-phone"/></svg> 0660 741 7778</a>
+        <a class="btn btn-wa" href="https://wa.me/436607417778"><svg class="ico"><use href="#i-chat"/></svg> WhatsApp</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>15+</strong> Jahre Berufserfahrung</li>
+        <li><strong>100 %</strong> Hausbesuche</li>
+        <li><strong>Kasse</strong> erstattet einen Teil zurück</li>
+      </ul>
+    </div>
+    <div class="hero-photo">
+      <img src="marek.JPG" alt="Physiotherapeut Bc. Marek Záhorec" width="582" height="797">
+      <div class="photo-badge"><svg class="ico"><use href="#i-pin"/></svg> Schwerpunkt 20. &amp; 21. Bezirk</div>
+    </div>
+  </div>
 </section>
 
-<section id="leistungen" class="container">
-<h2>Leistungen</h2>
-<div class="cards">
-<div class="card"><i class="fa-solid fa-bone"></i><h3>Orthopädie</h3></div>
-<div class="card"><i class="fa-solid fa-brain"></i><h3>Neurologie</h3></div>
-<div class="card"><i class="fa-solid fa-droplet"></i><h3>Lymphdrainage</h3></div>
-<div class="card"><i class="fa-solid fa-house-medical"></i><h3>Hausbesuche</h3></div>
-<div class="card"><i class="fa-solid fa-person-cane"></i><h3>Geriatrie</h3></div>
-<div class="card"><i class="fa-solid fa-person-walking"></i><h3>Gangtraining</h3></div>
-</div>
+<section id="schwerpunkte" class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Schwerpunkte</p>
+      <h2>Wobei ich Ihnen helfe</h2>
+      <p>Jede Behandlung ist individuell und findet in Ihrer gewohnten Umgebung statt. So können wir genau dort üben, wo Sie den Alltag meistern: auf der Stiege, im Bad, beim Aufstehen aus dem Bett.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon"><svg class="ico"><use href="#i-balance"/></svg></div>
+      <div>
+        <h3>Gleichgewicht &amp; Sturzprävention</h3>
+        <p>Unsicherheit beim Gehen oder Angst vor Stürzen schränken das Leben stark ein. Mit gezieltem Gleichgewichts-, Kraft- und Gangtraining werden Sie wieder sicherer auf den Beinen. Ich prüfe auch Ihre Wohnung auf Stolperfallen und berate zu Hilfsmitteln.</p>
+        <ul class="tags"><li>Gleichgewichtstraining</li><li>Gangschulung</li><li>Kraft &amp; Koordination</li><li>Hilfsmittelberatung</li></ul>
+      </div>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon"><svg class="ico"><use href="#i-knee"/></svg></div>
+        <h3>Reha nach Knie- &amp; Hüft-OP</h3>
+        <p>Nach Knie- oder Hüftprothese, Kreuzband- oder Meniskus-OP: Beweglichkeit zurückgewinnen, Muskeln aufbauen, sicher gehen lernen, mit und ohne Krücken.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg class="ico"><use href="#i-brain"/></svg></div>
+        <h3>Neurologie</h3>
+        <p>Therapie bei Parkinson, infantiler Cerebralparese (ICP), nach Schlaganfall und bei Multipler Sklerose. Ziel ist, Bewegung, Selbstständigkeit und Alltag zu verbessern.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg class="ico"><use href="#i-hand"/></svg></div>
+        <h3>Heilmassage</h3>
+        <p>Lockert verspannte Muskulatur, lindert Schmerzen und fördert die Durchblutung. Ideal auch in Kombination mit Physiotherapie.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg class="ico"><use href="#i-drop"/></svg></div>
+        <h3>Manuelle Lymphdrainage</h3>
+        <p>Sanfte Technik bei Schwellungen nach Operationen, Verletzungen oder bei Lymphödemen. Entlastet das Gewebe und beschleunigt die Heilung.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg class="ico"><use href="#i-walk"/></svg></div>
+        <h3>Mobilisation &amp; Geriatrie</h3>
+        <p>Nach Krankenhausaufenthalt oder längerer Bettlägerigkeit: wieder aufstehen, gehen und den Alltag selbstständig bewältigen.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg class="ico"><use href="#i-spine"/></svg></div>
+        <h3>Rücken- &amp; Gelenkschmerzen</h3>
+        <p>Bei Rücken-, Nacken- oder Schulterbeschwerden: Ursachen finden, Schmerzen lindern und mit einem Übungsprogramm vorbeugen.</p>
+      </article>
+    </div>
+  </div>
 </section>
 
-<section class="blue">
-<div class="container">
-<h2>Kostenerstattung</h2>
-<p>Als Wahltherapeut rechne ich nicht direkt mit den Krankenkassen ab. Mit ärztlicher Verordnung können Kosten bei ÖGK, SVS oder BVAEB eingereicht werden. Eine private Zusatzversicherung kann weitere Kosten übernehmen.</p>
-</div>
+<section id="ablauf" class="section section-tint">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Ablauf</p>
+      <h2>So einfach geht's</h2>
+    </div>
+    <ol class="steps">
+      <li><span class="step-num">1</span><h3>Kontakt aufnehmen</h3><p>Rufen Sie an, schreiben Sie auf WhatsApp oder nutzen Sie das Formular. Wir besprechen kurz Ihre Beschwerden.</p></li>
+      <li><span class="step-num">2</span><h3>Termin bei Ihnen zu Hause</h3><p>Ich komme zum vereinbarten Termin. Sie brauchen nichts vorzubereiten, bequeme Kleidung reicht.</p></li>
+      <li><span class="step-num">3</span><h3>Therapie &amp; Übungsprogramm</h3><p>Nach einer gründlichen Befundung behandeln wir gezielt. Sie bekommen Übungen für die Zeit zwischen den Terminen.</p></li>
+    </ol>
+  </div>
 </section>
 
-<section id="preise" class="container">
-<h2>Preise</h2>
-<div class="cards">
-<div class="price"><h3>30 Minuten</h3><span>90 €</span></div>
-<div class="price"><h3>45 Minuten</h3><span>115 €</span></div>
-<div class="price"><h3>60 Minuten</h3><span>135 €</span></div>
-</div>
+<section id="preise" class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Preise</p>
+      <h2>Transparente Preise</h2>
+      <p>Der Preis setzt sich aus der Behandlung und einer Anfahrtspauschale für den Hausbesuch zusammen.</p>
+    </div>
+
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Behandlung 45 Minuten</h3>
+        <p class="price">80 €</p>
+        <p class="muted">Physiotherapie, Heilmassage oder Lymphdrainage</p>
+      </div>
+      <div class="price-card price-card-main">
+        <span class="ribbon">Empfohlen</span>
+        <h3>Behandlung 60 Minuten</h3>
+        <p class="price">100 €</p>
+        <p class="muted">Physiotherapie, Heilmassage oder Lymphdrainage</p>
+      </div>
+    </div>
+
+    <div class="travel">
+      <h3><svg class="ico"><use href="#i-home"/></svg> Anfahrtspauschale Hausbesuch</h3>
+      <table>
+        <tbody>
+          <tr><td>20. und 21. Bezirk</td><td>+ 35 €</td></tr>
+          <tr><td>Alle anderen Wiener Bezirke</td><td>+ 45 €</td></tr>
+          <tr><td>Außerhalb von Wien</td><td>ab 50 €, nach Vereinbarung</td></tr>
+        </tbody>
+      </table>
+      <p class="example"><strong>Beispiel:</strong> 60 Minuten im 21. Bezirk = 100 € + 35 € = <strong>135 €</strong> pro Termin.</p>
+    </div>
+  </div>
 </section>
 
-<section class="container">
-<h2>Terminanfrage</h2>
-<form action="https://formspree.io/f/xwvjvyej" method="POST" class="form">
-<input type="text" name="name" placeholder="Name" required>
-<input type="email" name="email" placeholder="E-Mail" required>
-<input type="tel" name="phone" placeholder="Telefon">
-<textarea name="message" placeholder="Ihre Nachricht"></textarea>
-<button type="submit">Termin anfragen</button>
-</form>
+<section id="kostenerstattung" class="section section-tint">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Kostenerstattung</p>
+      <h2>Einen Teil zahlt Ihre Krankenkasse zurück</h2>
+      <p>Ich bin Wahltherapeut, habe also keinen Vertrag mit den Krankenkassen. Sie bezahlen die Behandlung direkt bei mir und reichen die Honorarnote selbst bei Ihrer Kasse ein. Mit ärztlicher Verordnung erhalten Sie einen Teil der Kosten zurück.</p>
+    </div>
+
+    <ol class="refund-steps">
+      <li>
+        <h3>Ärztliche Verordnung holen</h3>
+        <p>Ihr Haus- oder Facharzt stellt eine Verordnung für Physiotherapie aus. Wichtig: Lassen Sie <strong>„Hausbesuch“</strong> auf der Verordnung vermerken, sonst wird der Zuschlag für den Hausbesuch nicht erstattet.</p>
+      </li>
+      <li>
+        <h3>Bewilligung prüfen</h3>
+        <p>Je nach Krankenkasse muss die Verordnung vor Therapiebeginn bewilligt werden (z.&nbsp;B. bei der SVS oder KFA). Bei der ÖGK und BVAEB ist das derzeit meist nicht nötig. Im Zweifel fragen Sie kurz bei Ihrer Kasse nach.</p>
+      </li>
+      <li>
+        <h3>Behandlung &amp; Honorarnote</h3>
+        <p>Nach den Behandlungen bezahlen Sie bei mir und erhalten eine Honorarnote mit allen Angaben, die Ihre Kasse braucht.</p>
+      </li>
+      <li>
+        <h3>Selbst einreichen</h3>
+        <p>Reichen Sie Honorarnote, Zahlungsbestätigung und Verordnung bei Ihrer Krankenkasse ein, online (z.&nbsp;B. über meineSV bzw. die ÖGK-App), per Post oder persönlich. Die Rückerstattung kommt auf Ihr Konto.</p>
+      </li>
+    </ol>
+
+    <div class="info-grid">
+      <div class="info">
+        <h3>Wie viel bekomme ich zurück?</h3>
+        <p>Die Krankenkasse erstattet einen Teil der Kosten, berechnet nach ihrem eigenen Tarif, nicht nach dem Betrag Ihrer Rechnung. Ein Teil der Kosten bleibt daher bei Ihnen. Wie viel Sie genau zurückbekommen, hängt von Ihrer Krankenkasse ab. Am besten fragen Sie dort direkt nach.</p>
+      </div>
+      <div class="info">
+        <h3>Private Zusatzversicherung</h3>
+        <p>Haben Sie eine private Zusatzversicherung, übernimmt diese oft einen Teil oder sogar den gesamten Restbetrag. Reichen Sie dafür die Honorarnote zusammen mit der Abrechnung Ihrer Krankenkasse ein.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="kontakt" class="contact">
-<div class="container">
-<h2>Kontakt</h2>
-<p>📞 0660 741 7778</p>
-<p>✉ marekzaho@gmail.com</p>
-<p>WhatsApp verfügbar.</p>
-</div>
+<section id="ueber-mich" class="section">
+  <div class="container about">
+    <div class="section-head left">
+      <p class="eyebrow">Über mich</p>
+      <h2>Bc. Marek Záhorec</h2>
+    </div>
+    <div class="about-text">
+      <p>Ich bin selbstständiger Physiotherapeut mit mehr als 15 Jahren Berufserfahrung. Meine Ausbildung habe ich in Piešťany absolviert, einem der bekanntesten Kur- und Rehabilitationsorte Europas. Meine Schwerpunkte sind Orthopädie, Neurologie und Rehabilitation.</p>
+      <p>Ich arbeite ausschließlich im Hausbesuch. Für mich hat das einen großen Vorteil: Ich sehe, wie Sie wohnen und wo im Alltag die Schwierigkeiten liegen, und kann die Therapie genau darauf abstimmen.</p>
+      <ul class="checklist">
+        <li><svg class="ico"><use href="#i-check"/></svg> Über 15 Jahre Erfahrung in Orthopädie, Neurologie und Rehabilitation</li>
+        <li><svg class="ico"><use href="#i-check"/></svg> Therapie in Ihrer gewohnten Umgebung, ohne Anfahrtsweg</li>
+        <li><svg class="ico"><use href="#i-check"/></svg> Behandlung auf Deutsch, Englisch, Slowakisch, Tschechisch und Italienisch</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
-<footer>
-<p>Bc. Marek Záhorec | GBR: 19-GBR-176446</p>
-<p><a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a></p>
+<section id="faq" class="section section-tint">
+  <div class="container narrow">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>Häufige Fragen</h2>
+    </div>
+    <details>
+      <summary>Brauche ich eine ärztliche Verordnung?</summary>
+      <p>Für die Behandlung selbst nicht unbedingt. Wenn Sie aber einen Teil der Kosten von der Krankenkasse zurückbekommen möchten, brauchen Sie eine Verordnung, idealerweise mit dem Vermerk „Hausbesuch“.</p>
+    </details>
+    <details>
+      <summary>In welchen Bezirken machen Sie Hausbesuche?</summary>
+      <p>In ganz Wien, mit Schwerpunkt im 20. und 21. Bezirk. Hausbesuche außerhalb von Wien sind nach Vereinbarung möglich.</p>
+    </details>
+    <details>
+      <summary>Was muss ich zum Termin vorbereiten?</summary>
+      <p>Nicht viel: bequeme Kleidung, etwas Platz zum Bewegen und, falls vorhanden, Arztbefunde oder OP-Berichte. Alles weitere bringe ich mit.</p>
+    </details>
+    <details>
+      <summary>Was passiert, wenn ich einen Termin absagen muss?</summary>
+      <p>Bitte sagen Sie Termine mindestens 24 Stunden vorher ab. Kurzfristig abgesagte oder nicht wahrgenommene Termine können verrechnet werden.</p>
+    </details>
+    <details>
+      <summary>Wie bezahle ich?</summary>
+      <p>Sie erhalten nach der Behandlung eine Honorarnote und können bar oder per Überweisung bezahlen.</p>
+    </details>
+  </div>
+</section>
+
+<section id="kontakt" class="section contact">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow light">Kontakt</p>
+      <h2>Termin vereinbaren</h2>
+      <p>Am schnellsten erreichen Sie mich telefonisch oder per WhatsApp. Oder schreiben Sie mir über das Formular, ich melde mich so bald wie möglich.</p>
+      <ul class="contact-list">
+        <li><svg class="ico"><use href="#i-phone"/></svg> <a href="tel:+436607417778">0660 741 7778</a></li>
+        <li><svg class="ico"><use href="#i-chat"/></svg> <a href="https://wa.me/436607417778">WhatsApp schreiben</a></li>
+        <li><svg class="ico"><use href="#i-mail"/></svg> <a href="mailto:marekzaho@gmail.com">marekzaho@gmail.com</a></li>
+        <li><svg class="ico"><use href="#i-pin"/></svg> Hausbesuche in Wien und Umgebung</li>
+      </ul>
+    </div>
+    <form action="https://formspree.io/f/xwvjvyej" method="POST" class="form">
+      <h3>Terminanfrage</h3>
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <div class="form-row">
+        <label>Telefon<input type="tel" name="phone" autocomplete="tel"></label>
+        <label>E-Mail<input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label>Bezirk / Ort<input type="text" name="bezirk" placeholder="z. B. 1210 Wien"></label>
+      <label>Ihre Nachricht<textarea name="message" rows="4" placeholder="Worum geht es? Wann passt es Ihnen?"></textarea></label>
+      <p class="form-note">Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Daten gemäß <a href="datenschutz.html">Datenschutzerklärung</a> zu.</p>
+      <button type="submit" class="btn btn-block">Termin anfragen</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <p>© <span id="year">2026</span> Bc. Marek Záhorec · Physiotherapeut · GBR: 19-GBR-176446</p>
+    <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  </div>
 </footer>
 
-<a href="https://wa.me/436607417778" class="wa-float"><i class="fa-brands fa-whatsapp"></i></a>
+<a href="https://wa.me/436607417778" class="wa-float" aria-label="WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
 
 <script>
-function acceptCookies(){
- localStorage.setItem('cookieAccepted','1');
- document.getElementById('cookie-banner').style.display='none';
-}
-if(localStorage.getItem('cookieAccepted')){
- document.addEventListener('DOMContentLoaded',()=>{
-  const b=document.getElementById('cookie-banner');
-  if(b) b.style.display='none';
- });
-}
+  const toggle = document.querySelector('.nav-toggle');
+  const menu = document.getElementById('menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', false);
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
